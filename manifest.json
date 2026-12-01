@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.5",
+    "version":  "1.0.6",
     "baseUrl":  "https://raw.githubusercontent.com/AlMagrhibi/co_re/main/patches/",
     "packages":  [
                      {
@@ -45,6 +45,15 @@
                          "extractTo":  ".",
                          "size":  193648,
                          "sha256":  "a7802b7bda27fb5186b544161a6c8529f3480c7ed981e3c9ead12d2c80fdbb35",
+                         "enabled":  true
+                     },
+                     {
+                         "id":  "patch-1.0.6",
+                         "archive":  "patch-1.0.6.zip",
+                         "format":  "zip",
+                         "extractTo":  ".",
+                         "size":  3029,
+                         "sha256":  "6a51ebabce33d6868197a09b1c0a49a249322c3630e6657089a330a2e5644e54",
                          "enabled":  true
                      }
                  ]
