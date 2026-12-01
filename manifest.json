@@ -1,0 +1,15 @@
+{
+    "version":  "1.0.1",
+    "baseUrl":  "https://raw.githubusercontent.com/AlMagrhibi/co_re/main/patches/",
+    "packages":  [
+                     {
+                         "id":  "patch-1.0.1",
+                         "archive":  "patch-1.0.1.zip",
+                         "format":  "zip",
+                         "extractTo":  ".",
+                         "size":  334,
+                         "sha256":  "9bf665dfe90edd08b266bf2a060a2acbf1d121e7b41d90d6a6ef66c9b85108b4",
+                         "enabled":  true
+                     }
+                 ]
+}
